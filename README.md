@@ -1,5 +1,7 @@
 # Jala Senja — 36 Species, 8 Archipelago Spots, One Legendary Baruna
 
+Docs: [FAQ](FAQ.md) · [AGENTS.md](AGENTS.md) · [CHANGELOG](CHANGELOG.md)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Sail a tanja-rigged perahu with a mega mendung batik sail across an Indonesian

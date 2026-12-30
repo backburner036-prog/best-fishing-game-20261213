@@ -63,3 +63,5 @@ is plain static HTML/JS for a desktop browser.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+**Docs:** [Troubleshooting](docs/TROUBLESHOOTING.md)

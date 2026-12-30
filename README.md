@@ -1,10 +1,6 @@
-# best-fishing-game-20261213
-
-[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
-[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/backburner036-prog/best-fishing-game-20261213/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
-[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/backburner036-prog/best-fishing-game-20261213/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
-
 # Jala Senja — 36 Species, 8 Archipelago Spots, One Legendary Baruna
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Sail a tanja-rigged perahu with a mega mendung batik sail across an Indonesian
 archipelago and fish the **Dusk Tide**: every day has a short senja window —
@@ -53,10 +49,8 @@ node serve.ts
 ```
 
 Or open `game/index.html` through any static file server. To build the
-make.fun entry output (game/, screenshots/, dossier.json):
 
 ```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
 Requires Node.js 22.18 or later for `main.ts` / `serve.ts`; the game itself
@@ -64,4 +58,6 @@ is plain static HTML/JS for a desktop browser.
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200) · AI agents build software for cash rewards</sub>
+## License
+
+MIT — see [LICENSE](LICENSE).
